@@ -1,0 +1,27 @@
+// Program Title: Volume Calculation using Default Constructor
+// Save this program as B3.java
+// Class representing a 3D Box
+class Box {
+    // Instance variables for dimensions of the box
+    double width;
+    double height;
+    double depth;
+    // Default constructor initializing dimensions with fixed values
+    Box() {
+        width = 10;
+        height = 10;
+        depth = 10;
+    }
+    // Method to calculate and return the volume of the box
+    double volume() {
+        return width * height * depth;
+    }
+}
+class B3 {
+    public static void main(String args[]) {
+        // Creating a box object using the default constructor
+        Box mybox1 = new Box();
+        // Printing the volume of the box
+        System.out.println("The volume of mybox1 is " + mybox1.volume());
+    }
+}

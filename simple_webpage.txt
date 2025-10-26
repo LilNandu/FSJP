@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Webpage</title>
+
+  <!-- CSS Styling -->
+  <style>
+    body {
+      background-color: #f0f8ff;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    h1 {
+      color: #2c3e50;
+      background-color: #e0f7fa;
+      padding: 20px 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+    }
+
+    h1:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HTML Content -->
+  <h1 id="welcome-text">Welcome to my webpage</h1>
+
+  <!-- JavaScript -->
+  <script>
+    // Optional: Add a small animation after page loads
+    window.onload = function() {
+      const text = document.getElementById("welcome-text");
+      text.style.color = "#007acc";
+    };
+  </script>
+
+</body>
+</html>
